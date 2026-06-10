@@ -210,4 +210,4 @@ tekagility-platform/
 
 ## 📄 License
 
-Copyright © 2024 TekAgility Systems Pvt. Ltd. All rights reserved.
+Copyright © Shalibhadra All rights reserved.
