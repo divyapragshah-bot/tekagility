@@ -1,0 +1,26 @@
+const express = require('express')
+const router = express.Router()
+
+const authRoutes = require('./auth.routes')
+const contactRoutes = require('./contact.routes')
+const leadRoutes = require('./lead.routes')
+const assessmentRoutes = require('./assessment.routes')
+const blogRoutes = require('./blog.routes')
+const newsletterRoutes = require('./newsletter.routes')
+const analyticsRoutes = require('./analytics.routes')
+const seoRoutes = require('./seo.routes')
+const userRoutes = require('./user.routes')
+const mediaRoutes = require('./media.routes')
+
+router.use('/auth', authRoutes)
+router.use('/contact', contactRoutes)
+router.use('/leads', leadRoutes)
+router.use('/assessments', assessmentRoutes)
+router.use('/blogs', blogRoutes)
+router.use('/newsletter', newsletterRoutes)
+router.use('/analytics', analyticsRoutes)
+router.use('/seo', seoRoutes)
+router.use('/users', userRoutes)
+router.use('/media', mediaRoutes)
+
+module.exports = router

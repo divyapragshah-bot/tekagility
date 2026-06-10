@@ -1,0 +1,20 @@
+{
+  "name": "tekagility-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:admin": "cd apps/admin && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "cd apps/web && npm install && cd ../admin && npm install && cd ../../backend && npm install",
+    "build:web": "cd apps/web && npm run build",
+    "build:admin": "cd apps/admin && npm run build"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.0"
+  }
+}
